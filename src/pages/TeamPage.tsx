@@ -59,19 +59,27 @@ export function TeamPage() {
                     </div>
                 </div>
                 <h2 className="mt-10 font-display text-2xl font-bold text-[#083D45]">Anggota Tim Project</h2>
-                {[true, false].map((isCore) => (
-                    <div key={String(isCore)} className={`mt-5 grid gap-4 sm:grid-cols-2 ${isCore ? 'lg:grid-cols-3' : 'lg:grid-cols-4'}`}>
-                        {WEBINAR_SERIES.flatMap((series) => series.speakers.map((speaker) => ({ series, speaker })))
-                            .sort((first, second) => Object.keys(roles).indexOf(first.speaker.name) - Object.keys(roles).indexOf(second.speaker.name))
-                            .filter(({ speaker }) => (Object.keys(roles).indexOf(speaker.name) < 3) === isCore)
-                            .map(({ series, speaker }) => (
-                                <article key={speaker.name} className={`flex items-center gap-4 border rounded-lg p-4 ${speaker.name === 'Edwin Cahyo Putranto' ? 'border-[#D99B26] bg-[#FFF9E9]' : isCore ? 'border-[#0B7358] bg-[#F2F8F6]' : 'border-[#CBE3DE]'}`}>
-                                    {photos[speaker.name] ? <img src={`/src/assets/images/pembicara/${encodeURIComponent(photos[speaker.name])}`} alt={`Foto ${speaker.name}`} className="w-16 h-16 shrink-0 rounded-full object-cover object-top bg-[#E5F1EE]" /> : <div className="w-16 h-16 shrink-0 rounded-full bg-[#E5F1EE] flex items-center justify-center text-[#5D736E]"><UserRound aria-hidden="true" /></div>}
-                                    <div className="min-w-0"><p className={`text-xs font-semibold ${speaker.name === 'Edwin Cahyo Putranto' ? 'text-[#946300]' : 'text-[#0B7358]'}`}>{roles[speaker.name]}</p><h3 className="mt-1 font-display font-bold text-[#083D45]">{speaker.name}</h3><p className="mt-1 text-xs text-[#57615B]">S1 {speaker.programStudi} · {series.code}</p></div>
-                                </article>
-                            ))}
-                    </div>
-                ))}
+                {[{ isCore: true, label: 'Tim Inti' }, { isCore: false, label: 'Anggota Tim' }].map(({ isCore, label }) => {
+                    const members = WEBINAR_SERIES.flatMap((series) => series.speakers.map((speaker) => ({ series, speaker })))
+                        .sort((first, second) => Object.keys(roles).indexOf(first.speaker.name) - Object.keys(roles).indexOf(second.speaker.name))
+                        .filter(({ speaker }) => (Object.keys(roles).indexOf(speaker.name) < 3) === isCore);
+
+                    return (
+                        <details key={label} open={isCore} className="mt-4 rounded-lg border border-[#D7E6E2] bg-[#F7FAF9]">
+                            <summary className="cursor-pointer px-5 py-4 font-display font-bold text-[#083D45] marker:text-[#09524B]">
+                                {label} <span className="ml-1 text-sm font-medium text-[#57615B]">({members.length})</span>
+                            </summary>
+                            <div className={`grid gap-4 px-4 pb-4 sm:grid-cols-2 ${isCore ? 'lg:grid-cols-3' : 'lg:grid-cols-4'}`}>
+                                {members.map(({ series, speaker }) => (
+                                    <article key={speaker.name} className={`flex items-center gap-4 border rounded-lg p-4 ${speaker.name === 'Edwin Cahyo Putranto' ? 'border-[#D99B26] bg-[#FFF9E9]' : isCore ? 'border-[#0B7358] bg-[#F2F8F6]' : 'border-[#CBE3DE]'}`}>
+                                        {photos[speaker.name] ? <img src={`/src/assets/images/pembicara/${encodeURIComponent(photos[speaker.name])}`} alt={`Foto ${speaker.name}`} className="w-16 h-16 shrink-0 rounded-full object-cover object-top bg-[#E5F1EE]" /> : <div className="w-16 h-16 shrink-0 rounded-full bg-[#E5F1EE] flex items-center justify-center text-[#5D736E]"><UserRound aria-hidden="true" /></div>}
+                                        <div className="min-w-0"><p className={`text-xs font-semibold ${speaker.name === 'Edwin Cahyo Putranto' ? 'text-[#946300]' : 'text-[#0B7358]'}`}>{roles[speaker.name]}</p><h3 className="mt-1 font-display font-bold text-[#083D45]">{speaker.name}</h3><p className="mt-1 text-xs text-[#57615B]">S1 {speaker.programStudi} · {series.code}</p></div>
+                                    </article>
+                                ))}
+                            </div>
+                        </details>
+                    );
+                })}
             </section>
             <section className="bg-[#063B3D] px-5 py-8 text-center">
                 <blockquote className="mx-auto flex max-w-[1280px] items-center justify-center gap-4 font-display text-lg font-bold italic text-white sm:gap-6 sm:text-xl">

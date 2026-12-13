@@ -1,4 +1,4 @@
-import { ChevronRight, Home, Landmark, UserRound, Users } from 'lucide-react';
+import { ChevronRight, UserRound, Users } from 'lucide-react';
 import perdanaPhoto from '../assets/images/narasumber/Perdana Nur Ambar Setyawan, S.H., M.H., SHEL, CTT.png';
 import { WEBINAR_SERIES, type PageRoute, type SeriesId } from '../data/pbmuData';
 
@@ -13,7 +13,6 @@ interface ExternalSpeakerCard {
   name: string;
   role: string;
   institution: string;
-  institutionIconClass: string;
   avatarUrl: string;
   avatarBgClass: string;
   cornerPrimary: string;
@@ -28,7 +27,6 @@ const EXTERNAL_SPEAKERS: ExternalSpeakerCard[] = [
     name: 'Arif Nur Faudin, S.Kom., M.Kom',
     role: 'Kepala Unit IT SIMRS',
     institution: 'RS PKU Muhammadiyah Mayong Jepara',
-    institutionIconClass: 'text-[#064E53]',
     avatarUrl: '/src/assets/images/narasumber/Arif%20Nur%20Faudin,%20S.Kom,%20M.Kom.png',
     avatarBgClass: 'border-[#CFE5DF] bg-[#D9EDE7]',
     cornerPrimary: '#93C6B6',
@@ -41,7 +39,6 @@ const EXTERNAL_SPEAKERS: ExternalSpeakerCard[] = [
     name: 'Perdana Nur Ambar Setyawan, S.H., S.Ak(c), M.H., SHEL, CBrev',
     role: 'Corporate Legal & Tax Specialist · Co-Founder',
     institution: 'PT Jogjalawkarta Legal Karya',
-    institutionIconClass: 'text-[#B67814]',
     avatarUrl: perdanaPhoto,
     avatarBgClass: 'border-[#F4DFAC] bg-[#FAF0D4]',
     cornerPrimary: '#EBB33A',
@@ -54,7 +51,6 @@ const EXTERNAL_SPEAKERS: ExternalSpeakerCard[] = [
     name: 'Ns. Siti Nurhayatun, S.Kep.',
     role: 'Kepala Satuan Pengawas Internal dan Manajer Pelayanan Pasien',
     institution: 'RS Islam Yogyakarta PDHI',
-    institutionIconClass: 'text-[#0B7358]',
     avatarUrl: '/src/assets/images/narasumber/Ns. Siti Nurhayatun, S.Kep.JPG',
     avatarBgClass: 'border-[#CBE5DC] bg-[#DFF0EA]',
     cornerPrimary: '#86C4AF',
@@ -132,15 +128,13 @@ export function SpeakersPage({ onNavigate }: SpeakersPageProps) {
                 onClick={() => onNavigate('/')}
                 className="inline-flex items-center gap-1.5 hover:text-[#F2B533] transition-colors cursor-pointer"
               >
-                <Home className="w-3.5 h-3.5" />
                 <span>Beranda</span>
               </button>
               <ChevronRight className="w-3.5 h-3.5 text-[#8AB8AF]" />
               <span className="font-semibold text-white">Pembicara</span>
             </nav>
 
-            <div className="flex items-center gap-3">
-              <span className="w-1.5 h-8 rounded-full bg-[#EBB33A]" aria-hidden="true" />
+            <div className="flex items-center">
               <h1 className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
                 Pembicara
               </h1>
@@ -158,7 +152,6 @@ export function SpeakersPage({ onNavigate }: SpeakersPageProps) {
         <div className="max-w-[1280px] mx-auto px-5 sm:px-6">
           <div className="flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-5">
             <div className="flex items-center gap-2.5 shrink-0">
-              <span className="w-1 h-6 rounded-full bg-[#EBB33A]" aria-hidden="true" />
               <h2 className="font-display text-xl sm:text-2xl font-bold text-[#083D45]">
                 Narasumber Eksternal
               </h2>
@@ -206,11 +199,7 @@ export function SpeakersPage({ onNavigate }: SpeakersPageProps) {
                       <p className="mt-1 text-xs sm:text-[13px] text-[#3F4742] leading-snug">
                         {speaker.role}
                       </p>
-                      <div className="mt-2.5 pt-2.5 border-t border-[#E6ECEA] flex items-center gap-2">
-                        <Landmark
-                          className={`w-4 h-4 shrink-0 ${speaker.institutionIconClass}`}
-                          aria-hidden="true"
-                        />
+                      <div className="mt-2.5 pt-2.5 border-t border-[#E6ECEA]">
                         <span className="text-xs font-medium text-[#142624]">
                           {speaker.institution}
                         </span>
@@ -229,7 +218,6 @@ export function SpeakersPage({ onNavigate }: SpeakersPageProps) {
         <div className="max-w-[1280px] mx-auto px-5 sm:px-6">
           <div className="flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-5">
             <div className="flex items-center gap-2.5 shrink-0">
-              <span className="w-1 h-6 rounded-full bg-[#EBB33A]" aria-hidden="true" />
               <h2 className="font-display text-xl sm:text-2xl font-bold text-[#083D45]">
                 Pembicara Mahasiswa
               </h2>
@@ -253,12 +241,11 @@ export function SpeakersPage({ onNavigate }: SpeakersPageProps) {
                   <button
                     type="button"
                     onClick={() => onNavigate('/rangkaian-webinar', series.id)}
-                    className={`${style.headerBg} px-5 py-3 flex items-center gap-3 text-left text-white hover:brightness-105 transition-all cursor-pointer`}
+                    className={`${style.headerBg} px-5 py-3 flex items-center text-left text-white hover:brightness-105 transition-all cursor-pointer`}
                   >
                     <span className="font-display text-base font-bold tracking-tight">
                       {series.code}
                     </span>
-                    <span className="h-4 w-px bg-white/30" aria-hidden="true" />
                   </button>
 
                   {/* Sub-band Title */}

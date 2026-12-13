@@ -1,12 +1,8 @@
 import {
   ArrowRight,
   Calendar,
-  Check,
   ChevronRight,
   Clock,
-  FileText,
-  GraduationCap,
-  Home,
   Laptop,
   Mic,
   UserRound,
@@ -28,7 +24,7 @@ const SERIES_TOPICS: Record<SeriesId, string[]> = {
   'series-01': [
     'Pemanfaatan AI secara Bijak untuk Kehidupan Sehari-hari',
     'Melindungi Data Pribadi dan Menghindari Penipuan Digital',
-    'Pemanfaatan Ruang Digital sebagai Daya Ungkit UMKM Lokal Berdaya Saing Global atau Cara Mudah Mengenalkan Unique Selling Produk bagi Start Up UMKM',
+    'Pemanfaatan Ruang Digital bagi UMKM',
     'Memanfaatkan Layanan Digital untuk Produktivitas Masyarakat',
   ],
   'series-02': [
@@ -56,7 +52,6 @@ const CARD_STYLES: Record<
     externalBadge: string;
     bulletColor: string;
     topicBg: string;
-    checkColor: string;
     ctaClass: string;
   }
 > = {
@@ -70,7 +65,6 @@ const CARD_STYLES: Record<
     externalBadge: 'bg-[#F7E5B0] text-[#5B410C]',
     bulletColor: 'bg-[#0B666D]',
     topicBg: 'bg-[#EEF5F4]',
-    checkColor: 'text-[#0B666D]',
     ctaClass: 'bg-[#064E53] hover:bg-[#053C40] text-white',
   },
   'series-02': {
@@ -84,7 +78,6 @@ const CARD_STYLES: Record<
     externalBadge: 'bg-[#F7E5B0] text-[#5B410C]',
     bulletColor: 'bg-[#D99B26]',
     topicBg: 'bg-[#FAF3E3]',
-    checkColor: 'text-[#B67814]',
     ctaClass: 'bg-[#D9A226] hover:bg-[#C28E1C] text-white',
   },
   'series-03': {
@@ -98,7 +91,6 @@ const CARD_STYLES: Record<
     externalBadge: 'bg-[#F7E5B0] text-[#5B410C]',
     bulletColor: 'bg-[#0B7358]',
     topicBg: 'bg-[#EEF5F4]',
-    checkColor: 'text-[#0B7358]',
     ctaClass: 'bg-[#0B5C4B] hover:bg-[#084639] text-white',
   },
 };
@@ -126,15 +118,13 @@ export function SeriesPage({ onTabChange, onNavigate, initialDetail }: SeriesPag
                 onClick={() => onNavigate('/')}
                 className="inline-flex items-center gap-1.5 hover:text-[#F2B533] transition-colors cursor-pointer"
               >
-                <Home className="w-3.5 h-3.5" />
                 <span>Beranda</span>
               </button>
               <ChevronRight className="w-3.5 h-3.5 text-[#8AB8AF]" />
               <span className="font-semibold text-white">Rangkaian Webinar</span>
             </nav>
 
-            <div className="flex items-center gap-3">
-              <span className="w-1.5 h-8 rounded-full bg-[#EBB33A]" aria-hidden="true" />
+            <div className="flex items-center">
               <h1 className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
                 Rangkaian Webinar
               </h1>
@@ -231,8 +221,7 @@ export function SeriesPage({ onTabChange, onNavigate, initialDetail }: SeriesPag
 
                       {/* Pembicara Mahasiswa */}
                       <div className="space-y-2 pt-0.5">
-                        <div className="flex items-center gap-1.5 text-xs font-bold text-[#083D45]">
-                          <GraduationCap className="w-4 h-4 text-[#09524B] shrink-0" />
+                        <div className="text-xs font-bold text-[#083D45]">
                           <span>Pembicara Mahasiswa</span>
                         </div>
                         <ul className="space-y-2.5 text-sm text-[#2A302C]">
@@ -255,14 +244,16 @@ export function SeriesPage({ onTabChange, onNavigate, initialDetail }: SeriesPag
                     {/* Topik Bahasan Box */}
                     <div className="px-4 pb-4">
                       <div className={`${style.topicBg} rounded-xl p-3.5 space-y-2`}>
-                        <div className="flex items-center gap-2 text-xs font-bold text-[#083D45]">
-                          <FileText className="w-3.5 h-3.5 text-[#09524B]" />
+                        <div className="text-xs font-bold text-[#083D45]">
                           <span>Topik Bahasan</span>
                         </div>
                         <ul className="space-y-2 text-sm text-[#2A302C]">
                           {topics.map((topic) => (
                             <li key={topic} className="flex items-start gap-2 leading-snug">
-                              <Check className={`w-3.5 h-3.5 shrink-0 mt-0.5 ${style.checkColor}`} />
+                              <span
+                                className={`w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 ${style.bulletColor}`}
+                                aria-hidden="true"
+                              />
                               <span>{topic}</span>
                             </li>
                           ))}

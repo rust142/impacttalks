@@ -1,11 +1,7 @@
 import {
-  BookOpen,
   ChevronRight,
   GraduationCap,
-  Home,
   Landmark,
-  Layers,
-  Monitor,
   Users,
 } from 'lucide-react';
 import { SeriesShowcaseGrid } from '../components/SeriesShowcaseGrid';
@@ -64,22 +60,18 @@ const ACTIVITY_CONCEPTS = [
   {
     label: 'Bentuk:',
     value: 'Webinar daring (Zoom Meeting)',
-    icon: Monitor,
   },
   {
     label: 'Jumlah:',
     value: '3 seri webinar',
-    icon: Layers,
   },
   {
     label: 'Pembicara:',
     value: '11 mahasiswa & 3 narasumber eksternal',
-    icon: Users,
   },
   {
     label: 'Luaran:',
     value: 'Buku kolaboratif, rekaman webinar, dan materi edukasi',
-    icon: BookOpen,
   },
 ];
 
@@ -119,15 +111,13 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
                 onClick={() => onNavigate('/')}
                 className="inline-flex items-center gap-1.5 hover:text-[#F2B533] transition-colors cursor-pointer"
               >
-                <Home className="w-3.5 h-3.5" />
                 <span>Beranda</span>
               </button>
               <ChevronRight className="w-3.5 h-3.5 text-[#8AB8AF]" />
               <span className="font-semibold text-white">Tentang Program</span>
             </nav>
 
-            <div className="flex items-center gap-3">
-              <span className="w-1.5 h-8 rounded-full bg-[#EBB33A]" aria-hidden="true" />
+            <div className="flex items-center">
               <h1 className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
                 Tentang Program
               </h1>
@@ -149,7 +139,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
             <div className="lg:col-span-7 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
               <div className="md:col-span-6 space-y-3.5">
                 <div className="flex items-center gap-2.5">
-                  <span className="w-1 h-5 rounded-full bg-[#EBB33A]" aria-hidden="true" />
                   <h2 className="font-display text-xl font-bold text-[#083D45]">
                     Apa itu IMPACT Talks?
                   </h2>
@@ -176,7 +165,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
             {/* Right Tujuan Program 01–06 */}
             <div className="lg:col-span-5 space-y-4 lg:border-l lg:border-[#E3E0D6] lg:pl-8">
               <div className="flex items-center gap-2.5">
-                <span className="w-1 h-5 rounded-full bg-[#EBB33A]" aria-hidden="true" />
                 <h2 className="font-display text-xl font-bold text-[#083D45]">Tujuan Program</h2>
               </div>
 
@@ -203,7 +191,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
             <div className="lg:col-span-3 bg-[#EAF4F1] border border-[#D4E6E0] rounded-xl p-5 flex flex-col justify-between gap-4">
               <div className="space-y-3">
                 <div className="flex items-center gap-2.5">
-                  <span className="w-1 h-5 rounded-full bg-[#EBB33A]" aria-hidden="true" />
                   <h2 className="font-display text-lg font-bold text-[#083D45]">
                     Filosofi IMPACT Talks
                   </h2>
@@ -226,7 +213,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
             {/* Manfaat Program (3 Columns) */}
             <div className="lg:col-span-5 bg-white border border-[#E3E0D6] rounded-xl p-5 flex flex-col justify-between">
               <div className="flex items-center gap-2.5 mb-4">
-                <span className="w-1 h-5 rounded-full bg-[#EBB33A]" aria-hidden="true" />
                 <h2 className="font-display text-lg font-bold text-[#083D45]">Manfaat Program</h2>
               </div>
 
@@ -256,23 +242,18 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
             {/* Konsep Kegiatan */}
             <div className="lg:col-span-4 bg-[#EAF4F1] border border-[#D4E6E0] rounded-xl p-5 flex flex-col justify-between">
               <div className="flex items-center gap-2.5 mb-3">
-                <span className="w-1 h-5 rounded-full bg-[#EBB33A]" aria-hidden="true" />
                 <h2 className="font-display text-lg font-bold text-[#083D45]">Konsep Kegiatan</h2>
               </div>
 
               <dl className="divide-y divide-[#D4E6E0] text-xs sm:text-sm">
-                {ACTIVITY_CONCEPTS.map((row) => {
-                  const Icon = row.icon;
-                  return (
-                    <div key={row.label} className="py-2.5 first:pt-1 last:pb-0 flex items-start gap-3">
-                      <Icon className="w-4 h-4 text-[#09524B] shrink-0 mt-0.5" />
-                      <div className="leading-snug">
-                        <dt className="inline font-bold text-[#083D45] mr-1">{row.label}</dt>
-                        <dd className="inline text-[#2A302C]">{row.value}</dd>
-                      </div>
+                {ACTIVITY_CONCEPTS.map((row) => (
+                  <div key={row.label} className="py-2.5 first:pt-1 last:pb-0">
+                    <div className="leading-snug">
+                      <dt className="inline font-bold text-[#083D45] mr-1">{row.label}</dt>
+                      <dd className="inline text-[#2A302C]">{row.value}</dd>
                     </div>
-                  );
-                })}
+                  </div>
+                ))}
               </dl>
             </div>
           </div>
@@ -283,7 +264,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
       <section className="py-10 lg:py-12">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-6">
           <div className="flex items-center gap-2.5 mb-5">
-            <span className="w-1 h-5 rounded-full bg-[#EBB33A]" aria-hidden="true" />
             <h2 className="font-display text-xl font-bold text-[#083D45]">
               Rangkaian Kegiatan Webinar
             </h2>

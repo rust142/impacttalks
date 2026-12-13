@@ -3,7 +3,6 @@ import {
   Calendar,
   Check,
   ChevronRight,
-  Home,
   Layers,
   Library,
   Lightbulb,
@@ -50,17 +49,17 @@ const BOOK_PARTS: BookPart[] = [
     chapters: [
       {
         bab: 'Bab 1',
-        title: 'Pemanfaatan AI secara Bijak untuk Kehidupan Sehari-hari',
+        title: 'Pemanfaatan AI secara bijak untuk kehidupan sehari-hari',
         author: 'Agung Maulana Malik',
       },
       {
         bab: 'Bab 2',
-        title: 'Melindungi Data Pribadi di Era Digital',
+        title: 'Melindungi data pribadi dan menghindari penipuan digital',
         author: 'Andang Kirmawan',
       },
       {
         bab: 'Bab 3',
-        title: 'Pemanfaatan Ruang Digital sebagai Daya Ungkit UMKM Lokal',
+        title: 'Pemanfaatan ruang digital bagi UMKM',
         author: 'Agus Widiyanto',
       },
       {
@@ -83,22 +82,22 @@ const BOOK_PARTS: BookPart[] = [
     chapters: [
       {
         bab: 'Bab 5',
-        title: 'Pencatatan Keuangan Sederhana untuk Keluarga dan Usaha',
+        title: 'Pencatatan keuangan sederhana untuk keluarga dan usaha',
         author: 'Rizal Ode',
       },
       {
         bab: 'Bab 6',
-        title: 'Mengenali Bank Digital yang Aman dan Risiko Investasi di Era Digital',
+        title: 'Mengenali bank digital yang aman dan risiko investasi di era digital',
         author: 'Edwin Cahyo Putranto',
       },
       {
         bab: 'Bab 7',
-        title: 'Langkah Praktis Memulai dan Mengelola Usaha Kecil',
+        title: 'Langkah praktis memulai dan mengelola usaha kecil',
         author: 'Anita Rahayu',
       },
       {
         bab: 'Bab 8',
-        title: 'Strategi Pemasaran Digital bagi Pelaku UMKM',
+        title: 'Strategi pemasaran digital bagi pelaku UMKM',
         author: 'Maman Rosmana',
       },
     ],
@@ -190,15 +189,13 @@ export function BooksPage({ onNavigate }: BooksPageProps) {
                 onClick={() => onNavigate('/')}
                 className="inline-flex items-center gap-1.5 hover:text-[#F2B533] transition-colors cursor-pointer"
               >
-                <Home className="w-3.5 h-3.5" />
                 <span>Beranda</span>
               </button>
               <ChevronRight className="w-3.5 h-3.5 text-[#8AB8AF]" />
               <span className="font-semibold text-white">Buku</span>
             </nav>
 
-            <div className="flex items-center gap-3">
-              <span className="w-1.5 h-8 rounded-full bg-[#EBB33A]" aria-hidden="true" />
+            <div className="flex items-center">
               <h1 className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
                 Buku IMPACT Talks 2026
               </h1>
@@ -320,7 +317,6 @@ export function BooksPage({ onNavigate }: BooksPageProps) {
             {/* Right: Tentang Buku Card */}
             <aside className="lg:col-span-4 bg-[#EFF6F4] border border-[#DCE7E4] rounded-2xl p-5">
               <div className="flex items-center gap-2.5 pb-3">
-                <span className="w-1 h-5 rounded-full bg-[#EBB33A]" aria-hidden="true" />
                 <h3 className="font-display text-lg font-bold text-[#083D45]">Tentang Buku</h3>
               </div>
 
@@ -347,7 +343,6 @@ export function BooksPage({ onNavigate }: BooksPageProps) {
         <div className="max-w-[1280px] mx-auto px-5 sm:px-6">
           <div className="flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-5">
             <div className="flex items-center gap-2.5 shrink-0">
-              <span className="w-1 h-6 rounded-full bg-[#EBB33A]" aria-hidden="true" />
               <h2 className="font-display text-xl sm:text-2xl font-bold text-[#083D45]">
                 Daftar Bab dan Penulis
               </h2>
@@ -447,23 +442,6 @@ export function BooksPage({ onNavigate }: BooksPageProps) {
           </div>
         </div>
 
-        {/* Subtle Bottom Corner Curved Ribbons */}
-        <svg
-          viewBox="0 0 180 60"
-          aria-hidden="true"
-          className="hidden lg:block absolute bottom-0 left-0 w-44 h-12 pointer-events-none"
-        >
-          <path d="M0,0 Q75,20 155,60 L0,60 Z" fill="#EBB33A" />
-          <path d="M0,22 Q55,34 115,60 L0,60 Z" fill="#064E53" />
-        </svg>
-        <svg
-          viewBox="0 0 180 60"
-          aria-hidden="true"
-          className="hidden lg:block absolute bottom-0 right-0 w-44 h-12 pointer-events-none"
-        >
-          <path d="M180,0 Q105,20 25,60 L180,60 Z" fill="#0B666D" />
-          <path d="M180,22 Q125,34 65,60 L180,60 Z" fill="#064E53" />
-        </svg>
       </section>
     </div>
   );

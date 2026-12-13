@@ -1,4 +1,3 @@
-import { Calendar } from 'lucide-react';
 import pmbuLogo from '../assets/images/mitra/PMBU.png';
 import jogjalawkartaLogo from '../assets/images/mitra/PT Jogjalawkarta Legal Karya.png';
 import mayongLogo from '../assets/images/mitra/RS PKU Muhammadiyah Mayong.png';
@@ -86,17 +85,6 @@ export function Footer({ onNavigate }: FooterProps) {
           ))}
         </nav>
 
-        {/* Right Quick Registration CTA */}
-        <div>
-          <a
-            href="/rangkaian-webinar"
-            onClick={(e) => handleClick(e, '/rangkaian-webinar')}
-            className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-[#063B3D] bg-[#EBB33A] hover:bg-[#DFA52C] rounded-lg transition-colors whitespace-nowrap"
-          >
-            <Calendar className="w-3.5 h-3.5" />
-            <span>Registrasi Peserta</span>
-          </a>
-        </div>
       </div>
     </footer>
   );

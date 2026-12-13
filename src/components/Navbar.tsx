@@ -1,4 +1,4 @@
-import { Calendar, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
 import type { PageRoute } from '../data/pbmuData';
 
@@ -12,7 +12,7 @@ const NAV_ITEMS: { label: string; route: PageRoute }[] = [
   { label: 'Tentang Program', route: '/tentang-program' },
   { label: 'Rangkaian Webinar', route: '/rangkaian-webinar' },
   { label: 'Pembicara', route: '/pembicara' },
-  { label: 'Team Project', route: '/team-project' },
+  { label: 'Tim Projek', route: '/tim-projek' },
   { label: 'Buku', route: '/buku' },
   { label: 'Publikasi', route: '/publikasi' },
 ];
@@ -80,9 +80,8 @@ export function Navbar({ currentRoute, onNavigate }: NavbarProps) {
           <a
             href="/rangkaian-webinar"
             onClick={(e) => handleNavClick(e, '/rangkaian-webinar')}
-            className="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 text-[13px] font-semibold text-white bg-[#09524B] hover:bg-[#073E38] rounded-lg transition-colors whitespace-nowrap shrink-0"
+            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-[13px] font-semibold text-white bg-[#09524B] hover:bg-[#073E38] rounded-lg transition-colors whitespace-nowrap shrink-0"
           >
-            <Calendar className="w-4 h-4" />
             <span>Registrasi</span>
           </a>
 
@@ -121,9 +120,8 @@ export function Navbar({ currentRoute, onNavigate }: NavbarProps) {
           <a
             href="/rangkaian-webinar"
             onClick={(e) => handleNavClick(e, '/rangkaian-webinar')}
-            className="flex items-center justify-center gap-2 w-full py-2.5 px-4 text-sm font-semibold text-white bg-[#09524B] rounded-lg"
+            className="flex items-center justify-center w-full py-2.5 px-4 text-sm font-semibold text-white bg-[#09524B] rounded-lg"
           >
-            <Calendar className="w-4 h-4" />
             <span>Registrasi</span>
           </a>
         </div>

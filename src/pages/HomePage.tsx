@@ -65,7 +65,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
             {/* Left Intro Column */}
             <div className="lg:col-span-4 space-y-4">
               <div className="flex items-center gap-2.5">
-                <span className="w-1 h-5 rounded-full bg-[#EBB33A]" aria-hidden="true" />
                 <h2 className="font-display text-xl font-bold text-[#083D45]">
                   Tentang IMPACT Talks
                 </h2>
@@ -91,7 +90,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
             <div className="lg:col-span-8">
               <div className="flex items-center justify-between gap-4 mb-4">
                 <div className="flex items-center gap-2.5">
-                  <span className="w-1 h-5 rounded-full bg-[#EBB33A]" aria-hidden="true" />
                   <h2 className="font-display text-xl font-bold text-[#083D45]">
                     Rangkaian Webinar
                   </h2>
@@ -122,7 +120,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
             {/* Output Kegiatan */}
             <div className="lg:col-span-3 space-y-4">
               <div className="flex items-center gap-2.5">
-                <span className="w-1 h-5 rounded-full bg-[#EBB33A]" aria-hidden="true" />
                 <h2 className="font-display text-lg font-bold text-[#083D45]">Output Kegiatan</h2>
               </div>
 
@@ -174,7 +171,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
             {/* Timeline Kegiatan */}
             <div className="lg:col-span-5 space-y-5">
               <div className="flex items-center gap-2.5">
-                <span className="w-1 h-5 rounded-full bg-[#EBB33A]" aria-hidden="true" />
                 <h2 className="font-display text-lg font-bold text-[#083D45]">
                   Timeline Kegiatan
                 </h2>

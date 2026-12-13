@@ -6,6 +6,7 @@ export type PageRoute =
   | '/rangkaian-webinar'
   | '/pembicara'
   | '/tim'
+  | '/tim-projek'
   | '/team-project'
   | '/buku'
   | '/publikasi'
@@ -157,7 +158,7 @@ export const WEBINAR_SERIES: WebinarSeries[] = [
         no: 3,
         name: 'Agus Widiyanto',
         programStudi: 'Sistem Informasi',
-        subtopik: 'Pemanfaatan Ruang Digital sebagai Daya Ungkit UMKM Lokal Berdaya Saing Global atau Cara Mudah Mengenalkan Unique Selling Produk bagi Start Up UMKM',
+        subtopik: 'Pemanfaatan Ruang Digital bagi UMKM',
         ringkasan: 'Menonjolkan nilai unik produk lokal lewat etalase digital yang menarik.',
       },
       {

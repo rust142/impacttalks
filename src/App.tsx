@@ -16,6 +16,7 @@ const VALID_ROUTES: PageRoute[] = [
   '/rangkaian-webinar',
   '/pembicara',
   '/tim',
+  '/tim-projek',
   '/team-project',
   '/buku',
   '/publikasi',
@@ -88,7 +89,7 @@ export default function App() {
           />
         )}
         {currentRoute === '/pembicara' && <SpeakersPage onNavigate={navigate} />}
-        {(currentRoute === '/tim' || currentRoute === '/team-project') && <TeamPage />}
+        {(currentRoute === '/tim' || currentRoute === '/tim-projek' || currentRoute === '/team-project') && <TeamPage />}
         {currentRoute === '/buku' && <BooksPage onNavigate={navigate} />}
         {currentRoute === '/publikasi' && <PublicationsPage onNavigate={navigate} />}
         {currentRoute === '/publikasi/galeri' && <PublicationsPage onNavigate={navigate} galleryOnly />}
