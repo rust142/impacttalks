@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" fill="none">
+  <defs>
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2FA0A7" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0E5C63" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D4F56" />
+      <stop offset="100%" stop-color="#19858C" />
+    </linearGradient>
+    <linearGradient id="shieldOuter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#53D2C6" />
+      <stop offset="100%" stop-color="#158D86" />
+    </linearGradient>
+    <linearGradient id="shieldInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6FAF7" />
+      <stop offset="100%" stop-color="#B9ECE6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Cloud Backdrop -->
+  <path
+    d="M84 186h194c24 0 44-18 44-41 0-21-16-38-37-40-5-31-32-55-65-55-24 0-46 13-57 32-7-4-15-6-24-6-26 0-47 21-47 47 0 2 0 4 1 6-18 4-31 19-31 37 0 21 17 20 22 20Z"
+    fill="url(#cloudGrad)"
+  />
+
+  <!-- Soft Ground Shadow -->
+  <ellipse cx="176" cy="238" rx="116" ry="12" fill="#05383D" fill-opacity="0.28" />
+
+  <!-- Laptop Screen Back & Bezel -->
+  <rect x="66" y="76" width="174" height="114" rx="10" fill="#1C3D42" />
+  <rect x="74" y="84" width="158" height="96" rx="5" fill="url(#screenGrad)" />
+
+  <!-- Laptop UI Content -->
+  <rect x="86" y="96" width="66" height="8" rx="4" fill="#63D8CE" fill-opacity="0.8" />
+  <rect x="86" y="112" width="114" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.4" />
+  <rect x="86" y="124" width="94" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.28" />
+  <rect x="86" y="140" width="54" height="24" rx="5" fill="#136B72" stroke="#5ED4CA" stroke-opacity="0.5" stroke-width="1.5" />
+  <path d="M98 152l5 5 11-11" stroke="#F2B533" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="150" y="140" width="64" height="24" rx="5" fill="#136B72" />
+  <circle cx="164" cy="152" r="5" fill="#63D8CE" fill-opacity="0.7" />
+  <rect x="174" y="149" width="30" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.5" />
+
+  <!-- Laptop Base / Keyboard Deck -->
+  <path d="M48 190h210l18 28c2 3-1 7-5 7H35c-4 0-7-4-5-7l18-28Z" fill="#DFECEB" />
+  <path d="M58 196h190l10 14H48l10-14Z" fill="#9BBDC0" fill-opacity="0.55" />
+  <rect x="128" y="213" width="50" height="5" rx="2.5" fill="#7CA3A7" />
+  <path d="M30 223h246v4a4 4 0 0 1-4 4H34a4 4 0 0 1-4-4v-4Z" fill="#B6D1D3" />
+
+  <!-- Security Shield -->
+  <path
+    d="M258 98c24 14 46 16 56 17v48c0 39-25 65-56 79-31-14-56-40-56-79v-48c10-1 32-3 56-17Z"
+    fill="url(#shieldOuter)"
+    stroke="#E0F7F4"
+    stroke-width="3"
+  />
+  <path
+    d="M258 112c19 11 36 13 44 14v37c0 31-19 52-44 64-25-12-44-33-44-64v-37c8-1 25-3 44-14Z"
+    fill="url(#shieldInner)"
+  />
+
+  <!-- Padlock Inside Shield -->
+  <path
+    d="M244 160v-10c0-8 6-14 14-14s14 6 14 14v10"
+    stroke="#0B666D"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <rect x="236" y="158" width="44" height="34" rx="7" fill="#0B666D" />
+  <circle cx="258" cy="172" r="4.5" fill="#F2B533" />
+  <path d="M258 175v8" stroke="#F2B533" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Subtle Spark Accent Dots -->
+  <circle cx="318" cy="78" r="4" fill="#F2B533" fill-opacity="0.85" />
+  <circle cx="56" cy="112" r="3" fill="#63D8CE" fill-opacity="0.7" />
+</svg>

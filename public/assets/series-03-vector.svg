@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" fill="none">
+  <defs>
+    <linearGradient id="medShield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38B991" />
+      <stop offset="100%" stop-color="#0B7358" />
+    </linearGradient>
+    <linearGradient id="goldScale" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6C851" />
+      <stop offset="100%" stop-color="#C88A16" />
+    </linearGradient>
+    <linearGradient id="bookCover" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E8B78" />
+      <stop offset="100%" stop-color="#4CC6AE" />
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Ground Shadow -->
+  <ellipse cx="214" cy="240" rx="115" ry="12" fill="#0B5C4B" fill-opacity="0.16" />
+
+  <!-- Medical Shield with Plus Cross -->
+  <path
+    d="M174 52c28 16 54 18 66 20v54c0 45-29 75-66 91-37-16-66-46-66-91V72c12-2 38-4 66-20Z"
+    fill="url(#medShield)"
+    stroke="#FFFFFF"
+    stroke-width="3"
+  />
+  <path
+    d="M174 68c22 12 42 14 52 16v42c0 35-22 59-52 72-30-13-52-37-52-72V84c10-2 30-4 52-16Z"
+    fill="#E7F7F2"
+    fill-opacity="0.22"
+  />
+  <rect x="163" y="102" width="22" height="58" rx="5" fill="#FFFFFF" />
+  <rect x="145" y="120" width="58" height="22" rx="5" fill="#FFFFFF" />
+
+  <!-- Law Book Base (Right) -->
+  <path d="M196 198l44-22h92l-40 22H196Z" fill="url(#bookCover)" />
+  <path d="M196 198h96v24h-96v-24Z" fill="#0D6E5D" />
+  <path d="M292 198l40-22v24l-40 22v-24Z" fill="#F8F5EA" stroke="#C5D4CE" stroke-width="1.5" />
+  <path d="M198 205h90v12h-90v-12Z" fill="#F8F5EA" />
+  <line x1="204" y1="211" x2="282" y2="211" stroke="#D1DDD9" stroke-width="1.5" />
+
+  <!-- Balance Scale of Justice -->
+  <rect x="242" y="182" width="46" height="8" rx="3" fill="url(#goldScale)" />
+  <rect x="261" y="92" width="8" height="92" rx="4" fill="url(#goldScale)" />
+  <circle cx="265" cy="90" r="6" fill="#FFE07D" stroke="#C88A16" stroke-width="1.5" />
+
+  <!-- Scale Beam -->
+  <path d="M214 108c18-6 34-10 51-10s33 4 51 10" stroke="#D99B26" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Left Pan & Strings -->
+  <line x1="217" y1="110" x2="201" y2="152" stroke="#C88A16" stroke-width="2" />
+  <line x1="217" y1="110" x2="233" y2="152" stroke="#C88A16" stroke-width="2" />
+  <path d="M196 152h42c-2 10-10 16-21 16s-19-6-21-16Z" fill="url(#goldScale)" />
+
+  <!-- Right Pan & Strings -->
+  <line x1="313" y1="110" x2="297" y2="152" stroke="#C88A16" stroke-width="2" />
+  <line x1="313" y1="110" x2="329" y2="152" stroke="#C88A16" stroke-width="2" />
+  <path d="M292 152h42c-2 10-10 16-21 16s-19-6-21-16Z" fill="url(#goldScale)" />
+
+  <!-- Stethoscope Curve (Foreground Left) -->
+  <path
+    d="M114 156v24c0 16 12 28 28 28s28-12 28-28v-24"
+    stroke="#164B4A"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <circle cx="114" cy="154" r="5" fill="#F2B533" />
+  <circle cx="170" cy="154" r="5" fill="#F2B533" />
+  <path
+    d="M142 208c0 18 14 28 32 28 16 0 26-8 32-18"
+    stroke="#164B4A"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <circle cx="208" cy="216" r="12" fill="#46B8A3" stroke="#164B4A" stroke-width="3" />
+  <circle cx="208" cy="216" r="5" fill="#E7F7F2" />
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "IMPACT Talks 2026 — PBMU Kelompok 8 SiberMu",
+  "description": "Portal resmi rangkaian webinar pengabdian masyarakat IMPACT Talks 2026: From Knowledge to Community Impact oleh Kelompok 8 PBMU Universitas Siber Muhammadiyah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

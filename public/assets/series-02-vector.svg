@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" fill="none">
+  <defs>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38B570" />
+      <stop offset="100%" stop-color="#1E824E" />
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD45B" />
+      <stop offset="100%" stop-color="#D99B26" />
+    </linearGradient>
+    <linearGradient id="coinGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F6C851" />
+      <stop offset="100%" stop-color="#D8981E" />
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Ground Shadow -->
+  <ellipse cx="192" cy="242" rx="126" ry="12" fill="#B38328" fill-opacity="0.2" />
+
+  <!-- Growth Bar Chart -->
+  <rect x="128" y="168" width="26" height="62" rx="5" fill="#67CA8E" />
+  <rect x="162" y="144" width="26" height="86" rx="5" fill="#4DC07D" />
+  <rect x="196" y="118" width="26" height="112" rx="5" fill="#35B26D" />
+  <rect x="230" y="92" width="28" height="138" rx="6" fill="url(#barGrad)" />
+
+  <!-- Upward Gold Arrow -->
+  <path
+    d="M244 26l26 28h-15v32h-22V54h-15l26-28Z"
+    fill="url(#arrowGrad)"
+    stroke="#A66E0C"
+    stroke-opacity="0.35"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Coin Stacks (Left) -->
+  <g>
+    <ellipse cx="98" cy="228" rx="22" ry="6" fill="#C98817" />
+    <rect x="76" y="218" width="44" height="10" fill="url(#coinGrad)" />
+    <ellipse cx="98" cy="218" rx="22" ry="6" fill="#FFE07D" />
+
+    <rect x="76" y="206" width="44" height="10" fill="url(#coinGrad)" />
+    <ellipse cx="98" cy="206" rx="22" ry="6" fill="#FFE07D" />
+
+    <rect x="76" y="194" width="44" height="10" fill="url(#coinGrad)" />
+    <ellipse cx="98" cy="194" rx="22" ry="6" fill="#FFE07D" />
+
+    <rect x="76" y="182" width="44" height="10" fill="url(#coinGrad)" />
+    <ellipse cx="98" cy="182" rx="22" ry="6" fill="#FFE89C" />
+  </g>
+  <g>
+    <ellipse cx="134" cy="231" rx="20" ry="5.5" fill="#C98817" />
+    <rect x="114" y="222" width="40" height="9" fill="url(#coinGrad)" />
+    <ellipse cx="134" cy="222" rx="20" ry="5.5" fill="#FFE07D" />
+
+    <rect x="114" y="211" width="40" height="9" fill="url(#coinGrad)" />
+    <ellipse cx="134" cy="211" rx="20" ry="5.5" fill="#FFE89C" />
+  </g>
+
+  <!-- UMKM Storefront Shop -->
+  <rect x="172" y="146" width="124" height="88" rx="6" fill="#FFFDF7" stroke="#DFC794" stroke-width="2" />
+  <rect x="164" y="232" width="140" height="8" rx="4" fill="#D5BC88" />
+
+  <!-- Shop Windows & Door -->
+  <rect x="184" y="168" width="54" height="44" rx="4" fill="#E3F2EF" stroke="#B6D6CE" stroke-width="1.5" />
+  <rect x="192" y="188" width="14" height="16" rx="2" fill="#D99B26" fill-opacity="0.65" />
+  <rect x="212" y="182" width="16" height="22" rx="2" fill="#0B666D" fill-opacity="0.55" />
+
+  <rect x="250" y="168" width="34" height="64" rx="3" fill="#7D4F24" />
+  <rect x="256" y="176" width="22" height="22" rx="2" fill="#FCECC2" />
+  <circle cx="278" cy="204" r="2.5" fill="#F2B533" />
+
+  <!-- Striped Awning -->
+  <path d="M164 148l10-22h120l10 22H164Z" fill="#E48428" />
+  <path d="M188 126h20l-4 22h-22l6-22Z" fill="#FFFDF7" />
+  <path d="M224 126h20v22h-20v-22Z" fill="#FFFDF7" />
+  <path d="M260 126h20l6 22h-22l-4-22Z" fill="#FFFDF7" />
+  <!-- Awning Scallops -->
+  <circle cx="176" cy="148" r="12" fill="#D4741D" />
+  <circle cx="196" cy="148" r="12" fill="#F6EEDA" />
+  <circle cx="216" cy="148" r="12" fill="#D4741D" />
+  <circle cx="236" cy="148" r="12" fill="#F6EEDA" />
+  <circle cx="256" cy="148" r="12" fill="#D4741D" />
+  <circle cx="276" cy="148" r="12" fill="#F6EEDA" />
+  <circle cx="294" cy="148" r="10" fill="#D4741D" />
+</svg>
