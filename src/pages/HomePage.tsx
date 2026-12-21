@@ -20,36 +20,54 @@ const TIMELINE_STEPS = [
   {
     label: 'Persiapan',
     date: '(8 – 21 Okt 2026)',
+    startDate: '2026-10-08',
+    endDate: '2026-10-21',
     icon: ClipboardList,
-    active: false,
   },
   {
     label: 'Publikasi',
     date: '(22 Nov – 5 Des 2026)',
+    startDate: '2026-11-22',
+    endDate: '2026-12-05',
     icon: Megaphone,
-    active: false,
   },
   {
     label: 'Pelaksanaan Webinar',
     date: '(6, 12, 20 Des 2026)',
+    startDate: '2026-12-06',
+    endDate: '2026-12-20',
     icon: MonitorPlay,
-    active: true,
   },
   {
     label: 'Penyusunan Buku',
     date: '(Des 2026 – Jan 2027)',
+    startDate: '2026-12-21',
+    endDate: '2027-01-26',
     icon: FileText,
-    active: false,
   },
   {
     label: 'Pelaporan',
     date: '(s.d. 27 Jan 2027)',
+    startDate: '2027-01-27',
+    endDate: '2027-01-27',
     icon: Check,
-    active: false,
   },
 ];
 
+function getCurrentWibDate() {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Jakarta',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(new Date());
+  const part = (type: string) => parts.find((item) => item.type === type)?.value ?? '';
+  return `${part('year')}-${part('month')}-${part('day')}`;
+}
+
 export function HomePage({ onNavigate }: HomePageProps) {
+  const today = getCurrentWibDate();
+
   return (
     <div className="bg-white">
       <HeroSection
@@ -185,10 +203,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 <div className="grid grid-cols-2 sm:grid-cols-5 gap-4 sm:gap-2 relative z-10">
                   {TIMELINE_STEPS.map((step) => {
                     const Icon = step.icon;
+                    const isActive = today >= step.startDate && today <= step.endDate;
                     return (
-                      <div key={step.label} className="flex flex-col items-center text-center">
+                      <div key={step.label} aria-current={isActive ? 'step' : undefined} className="flex flex-col items-center text-center">
                         <span
-                          className={`w-10 h-10 rounded-full flex items-center justify-center border-2 ${step.active
+                          className={`w-10 h-10 rounded-full flex items-center justify-center border-2 ${isActive
                             ? 'bg-[#EBB33A] border-[#F6D68A] text-white shadow-xs'
                             : 'bg-[#D7EBE5] border-white text-[#09524B]'
                             }`}
@@ -248,9 +267,8 @@ export function HomePage({ onNavigate }: HomePageProps) {
                   <button
                     type="button"
                     onClick={() => onNavigate('/buku')}
-                    className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-[#DFA52C] hover:bg-[#C9911D] rounded-full transition-colors cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center px-4 py-2 text-xs font-semibold text-white bg-[#DFA52C] hover:bg-[#C9911D] rounded-full transition-colors cursor-pointer whitespace-nowrap"
                   >
-                    <BookOpen className="w-3.5 h-3.5" />
                     <span>Segera Terbit</span>
                   </button>
                 </div>
