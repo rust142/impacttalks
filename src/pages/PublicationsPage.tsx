@@ -196,6 +196,8 @@ const NEWS_ARTICLES: NewsArticle[] = [
     showHeroImage: false,
     body: [
       'Reporter: Rizal Ode dan Maman Rosmana  |  Minggu, 6 Desember 2026',
+      { image: { src: new URL('../assets/images/publikasi/webinar-01/reportase/00-thumbnail-reportase.png', import.meta.url).href, alt: 'Poster Webinar Series #1 IMPACT Talks 2026 dengan foto para pemateri' } },
+      { paragraph: [{ italic: 'Foto 1. Poster Webinar Series #1 IMPACT Talks 2026. (Dok. SiberMu)' }], align: 'center' },
       { image: { src: new URL('../assets/images/publikasi/webinar-01/reportase/01-image-reportase.jpg', import.meta.url).href, alt: 'Materi pembuka Masyarakat Cerdas Digital dari narasumber utama Arif Nur Faudin' } },
       { paragraph: [{ italic: 'Gambar 1. Materi pembuka “Masyarakat Cerdas Digital” dari narasumber utama, Arif Nur Faudin, M.Kom.' }], align: 'center' },
       { paragraph: [{ bold: 'IMPACT TALKS' }, ' — Satu berkas undangan pernikahan berformat APK di WhatsApp dapat menjadi pintu masuk pelaku kejahatan untuk mencuri data pribadi korbannya. Ancaman yang dekat dengan keseharian inilah salah satu sorotan dalam webinar Impact Talks 2026 Series 1 pada Minggu (6/12/2026).'] },
@@ -246,6 +248,8 @@ const NEWS_ARTICLES: NewsArticle[] = [
     showHeroImage: false,
     body: [
       'Reporter: Muhammad Rafli Rivaldi  |  Sabtu, 12 Desember 2026',
+      { image: { src: new URL('../assets/images/publikasi/webinar-02/reportase/00-thumbnail-reportase.png', import.meta.url).href, alt: 'Poster Webinar Series #2 IMPACT Talks 2026 dengan foto lima pemateri' } },
+      { paragraph: [{ italic: 'Foto 1. Poster Webinar Series #2 IMPACT Talks 2026. (Dok. SiberMu)' }], align: 'center' },
       { image: { src: new URL('../assets/images/publikasi/webinar-02/reportase/01-image-reportase.jpg', import.meta.url).href, alt: 'Narasumber Perdana Nur Ambar Setyawan memaparkan kewajiban hukum bank digital terhadap nasabah' } },
       { paragraph: [{ italic: 'Gambar 1. Narasumber utama, Perdana Nur Ambar Setyawan, memaparkan kewajiban hukum bank digital terhadap nasabah.' }], align: 'center' },
       { paragraph: [{ bold: 'IMPACT TALKS' }, ' — Akses masyarakat Indonesia terhadap layanan keuangan makin luas, tetapi pemahamannya belum sejalan. Survei Nasional Literasi dan Inklusi Keuangan (SNLIK) 2026 mencatat indeks inklusi keuangan sebesar 93,61 persen, sedangkan indeks literasinya 69,57 persen.'] },
@@ -296,6 +300,8 @@ const NEWS_ARTICLES: NewsArticle[] = [
     showHeroImage: false,
     body: [
       'Reporter: Edwin Cahyo Putranto  |  Minggu, 20 Desember 2026',
+      { image: { src: new URL('../assets/images/publikasi/webinar-01/reportase/00-thumbnail-series-03-reportase.png', import.meta.url).href, alt: 'Poster Webinar Series #3 IMPACT Talks 2026 dengan foto pemateri' } },
+      { paragraph: [{ italic: 'Foto 1. Poster Webinar Series #3 IMPACT Talks 2026. (Dok. SiberMu)' }], align: 'center' },
       { image: { src: new URL('../assets/images/publikasi/webinar-03/reportase/01-IMAGE-REPORTASE.jpg', import.meta.url).href, alt: 'Ns. Siti Nurhayatun, S.Kep. memaparkan materi pada Webinar Series 3 Impact Talks 2026' } },
       { paragraph: [{ italic: 'Ns. Siti Nurhayatun, S.Kep. memaparkan materi penguatan akses pelayanan kesehatan dalam Webinar Series 3 Impact Talks 2026. (Dok. Kelompok 8 PBMU)' }], align: 'center' },
       { paragraph: [{ bold: 'YOGYAKARTA' }, ' – Hak atas pelayanan kesehatan kerap baru disadari ketika seseorang sudah menjadi pasien. Karena itu, pada Minggu pagi (20/12/2026), Universitas Siber Muhammadiyah (SiberMu) mengajak masyarakat memahaminya lebih awal melalui Webinar Series 3 Impact Talks 2026 yang digelar lewat Zoom Meeting.'] },
